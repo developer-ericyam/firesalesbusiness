@@ -1,0 +1,8 @@
+{
+  "name": "IgnisGuard - Modern Fire Protection",
+  "description": "A premium, high-performance fire protection services and products showcase featuring modern UI, bold hierarchy, and an AI-driven safety consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
